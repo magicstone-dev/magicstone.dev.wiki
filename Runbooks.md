@@ -4,8 +4,8 @@ A runbook is meant as one place to quickly find information to rollback or mitig
 * TODO
 
 #### Docker-compose-based installs
-* [Ecko](https://github.com/magicstone-dev/ecko/wiki/Runbook-(docker-compose))
-* [Acropolis](https://github.com/magicstone-dev/acropolis/wiki/Runbook-(docker-compose))
+* [Ecko Runbook](https://github.com/magicstone-dev/ecko/wiki/Runbook-(docker-compose))
+* [Acropolis Runbook](https://github.com/magicstone-dev/acropolis/wiki/Runbook-(docker-compose))
 
 ### Other resources
 
