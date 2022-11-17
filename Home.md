@@ -1,9 +1,9 @@
 Welcome to the Magic Stone wiki. 
 
-Thank you for being here and feel free add content you think will be helpful for the community!
+Edit boldly.
 
-Magic Stone is applying the C4 protocol ([with our customizations](Addendum-to-C4-protocol)) to Federated Free/Libre Open Source Software (FFLOSS).
+Magic Stone is managing a fork of Mastodon called Ecko using the [Collective Code Construction Contract](https://rfc.zeromq.org/spec/42/) ([with customizations](Addendum-to-C4-protocol)).
 
-> **Mission: We're creating magic through evolution of the Fediverse**
+We also manage a fork of diaspora\* called Acropolis.
 
-If you'd like to help, see the [Contributing](Contributing) page.
+For ways to help, see the [Contributing](Contributing) page.
