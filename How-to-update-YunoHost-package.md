@@ -4,3 +4,10 @@
 1. Run `./bump_version.rb`
 1. Commit and PR against testing (merge immediately if you have permissions).
 1. Create PR against master.
+
+## Testing on a YunoHost server
+_This will delete data so only attempt on a test server!_
+
+1. Login to the terminal as admin
+1. `sudo yunohost app remove ecko`
+1. `sudo yunohost app install -f https://github.com/YunoHost-apps/ecko_ynh/tree/testing`
